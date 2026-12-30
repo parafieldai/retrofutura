@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Retrofutura</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -14 100 128'%3E%3Cpath d='M9.5 100V40A27 30.5 0 0 1 36 9.5C54 9.5 62 20 62 33S54 55 42 55H9.5M42 55C56 55 62 62 62 75V100' fill='none' stroke='%23d8262c' stroke-width='19'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-B5w-0PzH.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
+  <link rel="modulepreload" crossorigin href="./assets/rooms_tech-JuPnasxK.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DeWzUsLU.css">
+</head>
+<body>
+<canvas id="c" aria-label="Retrofutura, an explorable city" tabindex="0"></canvas>
+<div id="fade" aria-hidden="true"></div>
+<main id="title"><div class="mark" id="logo" role="img" aria-label="Retrofutura"></div><p id="tag">A city you can walk, sail and fly</p><div id="load"><i></i></div><p id="cap" role="status">Opening the shutters</p>
+<nav id="enter" hidden><button data-go="tour" class="pri">Sail the film route</button><button data-go="walk">Walk the city</button><button data-go="fly">Take to the air</button><button data-go="mega" id="goMega">Go to the capital</button></nav></main>
+<section id="hud" hidden>
+<div id="where"><b id="pname"></b><span id="psub"></span></div>
+<div id="modes" role="toolbar" aria-label="How to travel"></div>
+<div id="tools"><button id="bmap" title="Map (M)">Map</button><button id="bset" title="Settings" aria-expanded="false">Light &amp; view</button><button id="bhelp" title="Controls" aria-expanded="false">Controls</button></div>
+<div id="clock"><button id="flow" title="Change how time runs"></button><input id="hour" type="range" min="0" max="24" step="0.01" aria-label="Time of day"><output id="hh"></output></div>
+<div id="hint" role="status"></div>
+</section>
+<aside id="set" hidden><h2>Light &amp; view</h2><label>Clouds<input id="sCloud" type="range" min="0" max="1" step=".01"></label><label>Haze<input id="sHaze" type="range" min="0" max="3" step=".01"></label><label>Exposure<input id="sExp" type="range" min="-1.5" max="1.5" step=".01"></label><div class="row"><span>Detail</span><div id="qual"></div></div><label>Volume<input id="sVol" type="range" min="0" max="1" step=".01" value=".8"></label><label class="ck"><input id="sSnd" type="checkbox" checked>Sound</label><label class="ck"><input id="sFps" type="checkbox">Show frame rate</label></aside>
+<aside id="help" hidden><h2>Controls</h2><dl><dt>Look</dt><dd>Move the mouse (click the view first), or drag</dd><dt>Move</dt><dd>W A S D or arrow keys, Shift to go faster</dd><dt>Walking</dt><dd>Space jumps, E boards a boat at the water's edge</dd><dt>Flying</dt><dd>Space rises, Q sinks, scroll sets the speed</dd><dt>Boat</dt><dd>W and S for throttle, A and D to steer, V for the driver's seat</dd><dt>Anywhere</dt><dd>1 to 5 change how you travel, M map, Z zoom, H hide this panel</dd></dl><p class="cred">Scanned models: VW bus and motorcycle by Artec 3D (CC BY). Scanned materials, façade pieces and street furniture by Poly Haven (CC0). Sound: whistle, Beetle engine, boat engine, suspension railway and departure board by Work With Sounds (CC BY 4.0, via Wikimedia Commons, edited); further recordings from radio aporee, Nicholas A. Judy, NASA and Wikimedia Commons authors (public domain, CC0).</p></aside>
+<section id="map" hidden><div class="sheet"><header><h2 id="mtitle">The two cities</h2><div id="mtabs"><button data-c="retro">Retrofutura</button><button data-c="both">Both cities</button><button data-c="mega">Meridian</button></div><button id="mclose">Close</button></header><div class="cols"><div class="plan" id="plan"><div id="chart"></div><div id="pins"></div><div id="mzoom"><button data-z="+" aria-label="Closer">+</button><button data-z="-" aria-label="Further away">−</button></div></div><ol id="plist"></ol></div></div></section>
+<div id="fps" hidden></div>
+</body></html>
